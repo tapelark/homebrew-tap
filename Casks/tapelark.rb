@@ -1,6 +1,6 @@
 cask "tapelark" do
-  version "1.6.1"
-  sha256 "859eb74b51653ef3b963ffd43f322086edbd0422b453773f7ffbf2b80f3c9ab1"
+  version "1.6.2"
+  sha256 "437f4c9c2bbb2b610d938a2a1b27f0202db6471289b4db27d511f6aefb779319"
 
   url "https://downloads.tapelark.com/Tapelark-#{version}.dmg"
   name "Tapelark"
